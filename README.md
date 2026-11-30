@@ -40,6 +40,8 @@ smartindent.opens.fish = { "^%s*if%s", "^%s*for%s", "^%s*function%s", "^%s*while
 smartindent.closes.fish = { "^end$", "^else$" }
 ```
 
+`smartindent.newline()` is what `<Enter>` runs, for plugins that take the key over, like [vis-cmp](https://github.com/w0x7y/vis-cmp)
+
 ### limits
 
 a trailing comment hides an opener (`if x then -- note`), and `end` dedents as it is typed, so a line starting with a word like `ending` ends up dedented, as in vim
