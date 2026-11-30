@@ -2,11 +2,7 @@
 
 smart indentation while typing in [vis](https://github.com/martanne/vis), like neovim's: `<Enter>` keeps the line's indent and adds a level after a line that opens a block, and a line's closing bracket or word dedents it to the block's opener
 
-```lua
-if ready then
-  start()
-end -- dedents as you type the d
-```
+![typing: enter after a block opener indents, end dedents, and enter between braces splits them](screenshots/typing.png)
 
 - after a line ending in `{`, `(` or `[`, in any file, and after these, by syntax:
   - lua: `then`, `do`, `else`, `repeat`, `function(...)`
